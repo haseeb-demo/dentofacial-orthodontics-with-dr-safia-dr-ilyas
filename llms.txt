@@ -1,0 +1,9 @@
+# /Dentofacial Orthodontics with DR SAFIA & DR ILYAS/
+
+Canonical Origin: https://haseeb-demo.github.io/dentofacial-orthodontics-with-dr-safia-dr-ilyas
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/dentofacial-orthodontics-with-dr-safia-dr-ilyas/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/dentofacial-orthodontics-with-dr-safia-dr-ilyas/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/dentofacial-orthodontics-with-dr-safia-dr-ilyas/robots.txt): Crawler rules and permissions.
